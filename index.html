@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <title>To Do List</title>
+  </head>
+  <body class="relative">
+    <button
+      id="toggle-theme"
+      class="absolute top-5 right-5 p-3 rounded-2xl text-gray-100 bg-blue-500 hover:bg-blue-600 transition-colors ease-in-out duration-300 hover:cursor-pointer"
+    >
+      Light mode
+    </button>
+    <div
+      class="flex flex-col items-center min-h-screen bg-gray-100 dark:bg-gray-800 pt-20 p-4 gap-15"
+    >
+      <h1 class="text-9xl/40 font-bold dark:text-gray-100">To Do List App</h1>
+      <div
+        class="w-full max-w-md bg-white dark:bg-gray-700 rounded-lg shadow-md p-6 flex gap-4"
+      >
+        <input
+          type="text"
+          id="task-input"
+          placeholder="Enter a new task"
+          class="w-full rounded-xl p-2 text-gray-600 dark:text-gray-100 border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+        <button
+          id="add-task-button"
+          class="w-30 h-10 rounded-xl border border-gray-300 dark:border-gray-700 bg-blue-500 text-gray-100 font-semibold hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-colors ease-in-out duration-300"
+        >
+          Add Task
+        </button>
+      </div>
+      <ul id="task-list" class="flex flex-col gap-4 w-full max-w-md"></ul>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
